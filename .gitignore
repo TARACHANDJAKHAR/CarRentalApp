@@ -6,5 +6,4 @@ target/
 .idea/
 .vscode/
 logs/
-screenshots/
 .DS_Store
